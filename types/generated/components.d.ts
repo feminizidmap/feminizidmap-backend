@@ -33,7 +33,7 @@ export interface CommentsComments extends Struct.ComponentSchema {
     icon: 'feather';
   };
   attributes: {
-    comment: Schema.Attribute.String;
+    comment: Schema.Attribute.Text;
   };
 }
 

@@ -8,7 +8,7 @@
   "options": {},
   "attributes": {
     "comment": {
-      "type": "string"
+      "type": "text"
     }
   }
 }
